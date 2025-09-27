@@ -1,0 +1,58 @@
+:root{
+  --green: #22BF25;
+  --green-dark: #198C1A;
+  --green-light: #A8E6A9;
+  --white: #ffffff;
+  --muted: #6c757d;
+}
+
+/* Global */
+html { scroll-behavior: smooth; }
+body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color:#222; background:#fff; }
+
+/* Navbar */
+.bg-accent { background: linear-gradient(90deg, var(--green-dark), var(--green)); }
+.navbar-brand { letter-spacing: 0.3px; }
+
+/* Accent variants */
+.btn-accent {
+  background: var(--green);
+  color: var(--white);
+  border: 1px solid rgba(0,0,0,0.06);
+}
+.btn-accent:hover { background: var(--green-dark); color: var(--white); }
+.btn-outline-accent {
+  color: var(--green-dark);
+  border: 1px solid var(--green);
+}
+.btn-outline-accent:hover { background: var(--green-light); color: #083406; }
+
+/* Hero */
+.hero-section {
+  background-color: #9BED9D;  /* atau #E9FBEA sesuai selera */
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
+  min-height: 52vh;
+}
+
+.hero-img { max-height: 320px; object-fit: cover; }
+
+/* About card */
+.about-card { background: linear-gradient(180deg, #fff, #fbfffb); }
+
+/* Contact */
+#contact { padding-bottom: 5rem; }
+.form-control.is-invalid { border-color: #dc3545; box-shadow: none; }
+.invalid-feedback { display: block; }
+
+/* Footer */
+.bg-accent-dark { background: linear-gradient(90deg, var(--green-dark), #0e6f0f); }
+
+/* Utilities */
+.container { max-width: 1100px; }
+
+/* Small tweaks */
+@media (max-width: 767px) {
+  .hero-section { padding-top: 3rem; padding-bottom: 3rem; }
+  .hero-img { display: none; }
+}

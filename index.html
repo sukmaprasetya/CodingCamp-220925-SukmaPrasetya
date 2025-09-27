@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Monstar — Home</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Project CSS (satu file) -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-accent sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">MONSTAR</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="profile.html">Our Profile</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- BAGIAN 1: Input Nama (Hero) -->
+    <section id="hero" class="hero-section text-white py-5">
+      <div class="container">
+        <div class="row align-items-center gx-5">
+          <div class="col-md-7">
+            <h1 id="welcome-text" class="display-5 fw-bold">Hi, Guest!</h1>
+            <p class="lead">Selamat datang di <span class="fw-semibold">Monstar</span> — tempat perhiasan perak handmade dengan sentuhan tradisi Bali.</p>
+
+            <div class="input-group mt-4 w-100 w-md-75">
+              <input id="nameInput" type="text" class="form-control form-control-lg" placeholder="Masukkan nama kamu..." aria-label="Masukkan nama">
+              <button id="sayHiBtn" class="btn btn-accent btn-lg" type="button">Say Hi</button>
+            </div>
+
+            <div id="nameHint" class="form-text mt-2">Nama disimpan sementara di browser agar muncul lagi saat pindah halaman.</div>
+          </div>
+
+          <div class="col-md-5 d-none d-md-block text-center">
+            <img src="images/1.png" 
+                 alt="Perhiasan Perak Bali" class="img-fluid rounded shadow-lg hero-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAGIAN 2: About Company -->
+    <section id="about" class="py-5 bg-white">
+    <div class="container">
+        <div class="row align-items-center gx-5">
+        
+        <!-- Text -->
+        <div class="col-lg-6">
+            <h2 class="fw-bold">Monstar — Handmade Jewellery</h2>
+            <p class="mb-3">
+            Monstar adalah usaha kerajinan perak rumahan yang mengangkat motif tradisi Bali.
+            Kami menawarkan produk perhiasan berkualitas: cincin, kalung, gelang, dan custom order.
+            </p>
+
+            <ul class="list-unstyled mb-3">
+            <li>• <strong>Handmade:</strong> setiap produk dibuat dengan teliti oleh pengrajin lokal.</li>
+            <li>• <strong>Custom:</strong> bisa pesan motif khusus atau ukuran personal.</li>
+            <li>• <strong>Asli Bali:</strong> desain terinspirasi budaya Bali.</li>
+            </ul>
+
+            <a href="products.html" class="btn btn-outline-accent">Lihat Produk</a>
+        </div>
+
+        <!-- Image -->
+        <div class="col-lg-6 text-center">
+            <div class="about-card p-4 rounded shadow-sm">
+            <img src="images/2.png" alt="Crafting" 
+                class="img-fluid rounded mb-3"
+                style="max-height:300px; object-fit:cover;">
+            <p class="mb-0">"Kualitas, kearifan lokal, dan desain yang bermakna — itulah janji kami."</p>
+            </div>
+        </div>
+
+        </div>
+    </div>
+    </section>
+
+
+    <!-- BAGIAN 3: Message Us (Contact Form) -->
+    <section id="contact" class="py-5 bg-light">
+      <div class="container">
+        <h3 class="text-center fw-bold mb-4">Message Us</h3>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <form id="contactForm" novalidate>
+              <div class="mb-3">
+                <label for="cName" class="form-label">Name</label>
+                <input type="text" id="cName" class="form-control" placeholder="Nama lengkap">
+                <div class="invalid-feedback"></div>
+              </div>
+
+              <div class="mb-3">
+                <label for="cEmail" class="form-label">Email</label>
+                <input type="email" id="cEmail" class="form-control" placeholder="you@example.com">
+                <div class="invalid-feedback"></div>
+              </div>
+
+              <div class="mb-3">
+                <label for="cPhone" class="form-label">Phone Number</label>
+                <input type="text" id="cPhone" class="form-control" placeholder="0812xxxxxx">
+                <div class="invalid-feedback"></div>
+              </div>
+
+              <div class="mb-3">
+                <label for="cMessage" class="form-label">Message</label>
+                <textarea id="cMessage" class="form-control" rows="4" placeholder="Tulis pesan..."></textarea>
+                <div class="invalid-feedback"></div>
+              </div>
+
+              <button type="submit" class="btn btn-accent w-100">Submit</button>
+            </form>
+
+            <!-- hasil submit akan ditampilkan di sini -->
+            <div id="formOutput" class="mt-4"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-3 text-center text-white bg-accent-dark">
+    <div class="container">
+      <small>&copy; <span id="year"></span> Monstar — All rights reserved</small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (bundled) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Project JS (satu file) -->
+  <script src="js/script.js"></script>
+</body>
+</html>
